@@ -1,0 +1,20 @@
+{
+  "eventos": [
+    {
+      "id": "tb-america-vs-cali",
+      "titulo": "América de Cali vs Cali 2026-2",
+      "fecha_inicio": "2026-11-24",
+      "fecha_fin": "2026-11-24",
+      "hora": null,
+      "lugar": "Estadio Pascual Guerrero",
+      "ciudad": "Cali",
+      "categoria": "Deportes",
+      "precio": null,
+      "gratis": false,
+      "enlace": "https://tuboleta.com/es/eventos/america-de-cali-vs-cali-2026-2",
+      "fuente": "Tuboleta",
+      "patrocinado": false,
+      "capturado": "2026-11-22"
+    }
+  ]
+}
