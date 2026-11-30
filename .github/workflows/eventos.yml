@@ -1,0 +1,25 @@
+name: Actualizar eventos
+on:
+  schedule:
+    - cron: '0 5 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node actualizar-eventos.mjs
+      - name: Guardar cambios
+        run: |
+          if [ -n "$(git status --porcelain eventos-cali.json)" ]; then
+            git config user.name "eventos-bot"
+            git config user.email "eventos-bot@users.noreply.github.com"
+            git add eventos-cali.json
+            git commit -m "Actualizar eventos $(date -u +%F)"
+            git push
+          fi
