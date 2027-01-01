@@ -1,187 +1,11 @@
 {
-  "actualizado": "2026-12-31",
+  "actualizado": "2027-01-01",
   "nota": "Datos básicos con enlace a la fuente. Fotos y textos pertenecen a cada fuente.",
   "fuentes": {
     "ViveCali": "https://www.vivecali.com",
     "Tuboleta": "https://tuboleta.com"
   },
   "eventos": [
-    {
-      "id": "vc-21311",
-      "titulo": "Música selecta con Juanito Alimaña: salsa, cumbia y funk en Flores y Lechugas (30 de diciembre)",
-      "fecha_inicio": "2026-12-30",
-      "fecha_fin": "2026-12-31",
-      "hora": "18:00",
-      "lugar": null,
-      "ciudad": "Cali",
-      "categoria": "Salsa y Baile",
-      "precio": null,
-      "gratis": false,
-      "enlace": "https://www.vivecali.com/event/musica-selecta-con-juanito-alimana-salsa-cumbia-y-funk-en-flores-y-lechugas-30-de-diciembre/",
-      "fuente": "ViveCali",
-      "patrocinado": false,
-      "capturado": "2026-12-31"
-    },
-    {
-      "id": "vc-16389",
-      "titulo": "Remate de Feria: Fiesta Blanca de fin de año (Pa’ Las Que Sea)",
-      "fecha_inicio": "2026-12-30",
-      "fecha_fin": "2026-12-31",
-      "hora": "19:00",
-      "lugar": null,
-      "ciudad": "Cali",
-      "categoria": "Feria",
-      "precio": null,
-      "gratis": false,
-      "enlace": "https://www.vivecali.com/event/remate-de-feria-fiesta-blanca-de-fin-de-ano-pa-las-que-sea/",
-      "fuente": "ViveCali",
-      "patrocinado": false,
-      "capturado": "2026-12-31"
-    },
-    {
-      "id": "vc-20519",
-      "titulo": "White Festival Salsa: 30 de diciembre en La Boquería Menga (Acopi, Yumbo)",
-      "fecha_inicio": "2026-12-30",
-      "fecha_fin": "2026-12-31",
-      "hora": "19:00",
-      "lugar": null,
-      "ciudad": "Cali",
-      "categoria": "Salsa y Baile",
-      "precio": null,
-      "gratis": false,
-      "enlace": "https://www.vivecali.com/event/white-festival-salsa-30-de-diciembre-en-la-boqueria-menga-acopi-yumbo/",
-      "fuente": "ViveCali",
-      "patrocinado": false,
-      "capturado": "2026-12-31"
-    },
-    {
-      "id": "vc-17710",
-      "titulo": "Living Cantina de la Feria 2026 con Luis Alberto Posada (Diamante de Béisbol)",
-      "fecha_inicio": "2026-12-30",
-      "fecha_fin": "2026-12-31",
-      "hora": "19:30",
-      "lugar": null,
-      "ciudad": "Cali",
-      "categoria": "Concierto",
-      "precio": null,
-      "gratis": false,
-      "enlace": "https://www.vivecali.com/event/living-cantina-de-la-feria-2026-con-luis-alberto-posada-diamante-de-beisbol/",
-      "fuente": "ViveCali",
-      "patrocinado": false,
-      "capturado": "2026-12-31"
-    },
-    {
-      "id": "vc-20257",
-      "titulo": "Una Noche en Shanghai, 3.ª edición: cierre de Feria con DJs de electrónica en Praia Club (30 de diciembre)",
-      "fecha_inicio": "2026-12-30",
-      "fecha_fin": "2026-12-31",
-      "hora": "20:00",
-      "lugar": null,
-      "ciudad": "Cali",
-      "categoria": "Electrónica y Club",
-      "precio": null,
-      "gratis": false,
-      "enlace": "https://www.vivecali.com/event/una-noche-en-shanghai-3-a-edicion-cierre-de-feria-con-djs-de-electronica-en-praia-club-30-de-diciembre/",
-      "fuente": "ViveCali",
-      "patrocinado": false,
-      "capturado": "2026-12-31"
-    },
-    {
-      "id": "vc-20336",
-      "titulo": "Feria de Cali en Séptimo Cielo: Simulacro de fin de año (30 de diciembre)",
-      "fecha_inicio": "2026-12-30",
-      "fecha_fin": "2026-12-31",
-      "hora": "20:00",
-      "lugar": null,
-      "ciudad": "Cali",
-      "categoria": "Salsa y Baile",
-      "precio": null,
-      "gratis": false,
-      "enlace": "https://www.vivecali.com/event/feria-de-cali-en-septimo-cielo-simulacro-de-fin-de-ano-30-de-diciembre/",
-      "fuente": "ViveCali",
-      "patrocinado": false,
-      "capturado": "2026-12-31"
-    },
-    {
-      "id": "vc-21399",
-      "titulo": "El Adiós: última rumba del año en MalaMaña Salsa Bar (30 de diciembre)",
-      "fecha_inicio": "2026-12-30",
-      "fecha_fin": "2026-12-31",
-      "hora": "20:30",
-      "lugar": null,
-      "ciudad": "Cali",
-      "categoria": "Salsa y Baile",
-      "precio": null,
-      "gratis": false,
-      "enlace": "https://www.vivecali.com/event/el-adios-ultima-rumba-del-ano-en-malamana-salsa-bar-30-de-diciembre/",
-      "fuente": "ViveCali",
-      "patrocinado": false,
-      "capturado": "2026-12-31"
-    },
-    {
-      "id": "vc-20510",
-      "titulo": "The Last Toast: despedida del año en Narcisa Sky Disco (30 de diciembre)",
-      "fecha_inicio": "2026-12-30",
-      "fecha_fin": "2026-12-31",
-      "hora": "21:00",
-      "lugar": null,
-      "ciudad": "Cali",
-      "categoria": "Vida Nocturna",
-      "precio": null,
-      "gratis": false,
-      "enlace": "https://www.vivecali.com/event/the-last-toast-despedida-del-ano-en-narcisa-sky-disco-30-de-diciembre/",
-      "fuente": "ViveCali",
-      "patrocinado": false,
-      "capturado": "2026-12-31"
-    },
-    {
-      "id": "vc-20694",
-      "titulo": "Fiesta de San Silvestre: rock y pop con Ryan Rock, Lavasco y DJ Juan de León en El Faro (30 de diciembre)",
-      "fecha_inicio": "2026-12-30",
-      "fecha_fin": "2026-12-31",
-      "hora": "21:30",
-      "lugar": null,
-      "ciudad": "Cali",
-      "categoria": "Música",
-      "precio": null,
-      "gratis": false,
-      "enlace": "https://www.vivecali.com/event/fiesta-de-san-silvestre-rock-y-pop-con-ryan-rock-lavasco-y-dj-juan-de-leon-en-el-faro-30-de-diciembre/",
-      "fuente": "ViveCali",
-      "patrocinado": false,
-      "capturado": "2026-12-31"
-    },
-    {
-      "id": "vc-8177",
-      "titulo": "Amílcar Boscan & Conjunto Chaney en Living Club (Feria de Cali)",
-      "fecha_inicio": "2026-12-30",
-      "fecha_fin": "2026-12-31",
-      "hora": "22:00",
-      "lugar": null,
-      "ciudad": "Cali",
-      "categoria": "Concierto",
-      "precio": null,
-      "gratis": false,
-      "enlace": "https://www.vivecali.com/event/amilcar-boscan-conjunto-chaney-en-living-club-feria-de-cali/",
-      "fuente": "ViveCali",
-      "patrocinado": false,
-      "capturado": "2026-12-31"
-    },
-    {
-      "id": "vc-20808",
-      "titulo": "XXIII aniversario de ausencia física de Enrique Buenaventura: poesía, música y teatro en el TEC (31 de diciembre)",
-      "fecha_inicio": "2026-12-31",
-      "fecha_fin": "2026-12-31",
-      "hora": "10:00",
-      "lugar": null,
-      "ciudad": "Cali",
-      "categoria": "Arte y Exposiciones",
-      "precio": null,
-      "gratis": false,
-      "enlace": "https://www.vivecali.com/event/xxiii-aniversario-de-ausencia-fisica-de-enrique-buenaventura-poesia-musica-y-teatro-en-el-tec-31-de-diciembre/",
-      "fuente": "ViveCali",
-      "patrocinado": false,
-      "capturado": "2026-12-31"
-    },
     {
       "id": "vc-15483",
       "titulo": "Fiesta de San Silvestre – Fin de Año en Cantina La 15",
@@ -196,39 +20,7 @@
       "enlace": "https://www.vivecali.com/event/fiesta-de-san-silvestre-fin-de-ano-en-cantina-la-15/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2026-12-31"
-    },
-    {
-      "id": "vc-11334",
-      "titulo": "Noche de San Silvestre – Fin de Año en El Mulato Cabaret",
-      "fecha_inicio": "2026-12-31",
-      "fecha_fin": "2026-12-31",
-      "hora": "21:00",
-      "lugar": null,
-      "ciudad": "Cali",
-      "categoria": "Evento Temático",
-      "precio": null,
-      "gratis": false,
-      "enlace": "https://www.vivecali.com/event/noche-de-san-silvestre-fin-de-ano-en-el-mulato-cabaret/",
-      "fuente": "ViveCali",
-      "patrocinado": false,
-      "capturado": "2026-12-31"
-    },
-    {
-      "id": "vc-11289",
-      "titulo": "White Festival – Fiesta de Fin de Año con DJ Holmes Salsa (Yumbo)",
-      "fecha_inicio": "2026-12-31",
-      "fecha_fin": "2026-12-31",
-      "hora": "21:00",
-      "lugar": null,
-      "ciudad": "Cali",
-      "categoria": "Evento Temático",
-      "precio": null,
-      "gratis": false,
-      "enlace": "https://www.vivecali.com/event/white-festival-fiesta-de-fin-de-ano-con-dj-holmes-salsa-yumbo/",
-      "fuente": "ViveCali",
-      "patrocinado": false,
-      "capturado": "2026-12-31"
+      "capturado": "2027-01-01"
     },
     {
       "id": "vc-19413",
@@ -244,7 +36,7 @@
       "enlace": "https://www.vivecali.com/event/ritual-de-san-silvestre-vida-nueva-weekend-en-la-frecuencia-violeta-31-de-diciembre/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2026-12-31"
+      "capturado": "2027-01-01"
     },
     {
       "id": "vc-20564",
@@ -260,7 +52,7 @@
       "enlace": "https://www.vivecali.com/event/vinicius-honorio-en-praia-club-32-de-diciembre-1-de-enero/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2026-12-31"
+      "capturado": "2027-01-01"
     },
     {
       "id": "vc-19894",
@@ -276,7 +68,7 @@
       "enlace": "https://www.vivecali.com/event/open-mic-de-comedia-en-la-cantera-del-pombo-1-de-enero/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2026-12-31"
+      "capturado": "2027-01-01"
     },
     {
       "id": "vc-20528",
@@ -292,7 +84,7 @@
       "enlace": "https://www.vivecali.com/event/galas-del-unico-y-original-circo-atayde-en-el-teatro-san-fernando-15-al-17-de-enero/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2026-12-31"
+      "capturado": "2027-01-01"
     },
     {
       "id": "vc-20543",
@@ -308,7 +100,7 @@
       "enlace": "https://www.vivecali.com/event/candlelight-las-cuatro-estaciones-de-vivaldi-en-el-museo-la-tertulia-16-de-enero/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2026-12-31"
+      "capturado": "2027-01-01"
     },
     {
       "id": "vc-17725",
@@ -324,7 +116,7 @@
       "enlace": "https://www.vivecali.com/event/candlelight-coldplay-ed-sheeran-en-la-cinemateca-la-tertulia/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2026-12-31"
+      "capturado": "2027-01-01"
     },
     {
       "id": "vc-16254",
@@ -340,7 +132,7 @@
       "enlace": "https://www.vivecali.com/event/candlelight-tributo-a-juan-gabriel-museo-la-tertulia/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2026-12-31"
+      "capturado": "2027-01-01"
     },
     {
       "id": "vc-20546",
@@ -356,7 +148,7 @@
       "enlace": "https://www.vivecali.com/event/candlelight-exitos-de-la-salsa-en-el-museo-la-tertulia-30-de-enero/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2026-12-31"
+      "capturado": "2027-01-01"
     },
     {
       "id": "vc-16255",
@@ -372,7 +164,7 @@
       "enlace": "https://www.vivecali.com/event/candlelight-tributo-a-juan-luis-guerra-museo-la-tertulia/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2026-12-31"
+      "capturado": "2027-01-01"
     },
     {
       "id": "vc-20549",
@@ -388,7 +180,7 @@
       "enlace": "https://www.vivecali.com/event/candlelight-tributo-a-michael-jackson-en-el-museo-la-tertulia-6-de-febrero/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2026-12-31"
+      "capturado": "2027-01-01"
     },
     {
       "id": "vc-20534",
@@ -404,7 +196,7 @@
       "enlace": "https://www.vivecali.com/event/ricardo-quevedo-caer-con-estilo-en-el-teatro-calima-12-de-febrero/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2026-12-31"
+      "capturado": "2027-01-01"
     },
     {
       "id": "vc-20540",
@@ -420,7 +212,7 @@
       "enlace": "https://www.vivecali.com/event/chicho-arias-y-ahora-que-en-cali-teatro-12-de-febrero/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2026-12-31"
+      "capturado": "2027-01-01"
     },
     {
       "id": "vc-16256",
@@ -436,7 +228,7 @@
       "enlace": "https://www.vivecali.com/event/candlelight-disney-journeys-museo-la-tertulia/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2026-12-31"
+      "capturado": "2027-01-01"
     },
     {
       "id": "vc-16258",
@@ -452,7 +244,7 @@
       "enlace": "https://www.vivecali.com/event/candlelight-especial-san-valentin-museo-la-tertulia/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2026-12-31"
+      "capturado": "2027-01-01"
     },
     {
       "id": "vc-17902",
@@ -468,7 +260,7 @@
       "enlace": "https://www.vivecali.com/event/cassie-raptor-francia-hard-techno-maktub-x-beat-hell-la-frecuencia-violeta/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2026-12-31"
+      "capturado": "2027-01-01"
     },
     {
       "id": "vc-20537",
@@ -484,7 +276,7 @@
       "enlace": "https://www.vivecali.com/event/andres-lopez-la-pelota-de-letras-en-el-teatro-calima-4-de-marzo/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2026-12-31"
+      "capturado": "2027-01-01"
     },
     {
       "id": "vc-20552",
@@ -500,7 +292,7 @@
       "enlace": "https://www.vivecali.com/event/candlelight-stranger-things-en-el-museo-la-tertulia-5-de-marzo/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2026-12-31"
+      "capturado": "2027-01-01"
     },
     {
       "id": "vc-20522",
@@ -516,7 +308,7 @@
       "enlace": "https://www.vivecali.com/event/hombres-a-la-plancha-la-gran-noche-en-la-arena-usc-6-de-marzo/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2026-12-31"
+      "capturado": "2027-01-01"
     },
     {
       "id": "vc-16169",
@@ -532,7 +324,7 @@
       "enlace": "https://www.vivecali.com/event/ii-congreso-internacional-de-neurociencias-del-contexto-al-cerebro-arena-usc/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2026-12-31"
+      "capturado": "2027-01-01"
     },
     {
       "id": "vc-17728",
@@ -548,7 +340,7 @@
       "enlace": "https://www.vivecali.com/event/the-jazz-room-tributo-a-frank-sinatra-y-louis-armstrong-en-9th-avenue/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2026-12-31"
+      "capturado": "2027-01-01"
     },
     {
       "id": "vc-20246",
@@ -564,7 +356,7 @@
       "enlace": "https://www.vivecali.com/event/arcangel-la-maravilla-en-concierto-en-el-estadio-pascual-guerrero-13-de-marzo-de-2027/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2026-12-31"
+      "capturado": "2027-01-01"
     },
     {
       "id": "vc-14112",
@@ -580,7 +372,7 @@
       "enlace": "https://www.vivecali.com/event/rata-blanca-leyenda-tour-40-aniversario-cali/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2026-12-31"
+      "capturado": "2027-01-01"
     },
     {
       "id": "vc-12667",
@@ -596,7 +388,7 @@
       "enlace": "https://www.vivecali.com/event/caifanes-en-cali-arena-canaveralejo/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2026-12-31"
+      "capturado": "2027-01-01"
     },
     {
       "id": "vc-12393",
@@ -612,7 +404,7 @@
       "enlace": "https://www.vivecali.com/event/alex-ubago-gira-que-pides-tu-25-aniversario/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2026-12-31"
+      "capturado": "2027-01-01"
     },
     {
       "id": "vc-20525",
@@ -628,7 +420,7 @@
       "enlace": "https://www.vivecali.com/event/piaf-the-show-hymne-a-la-mome-con-nathalie-lermitte-en-la-arena-usc-17-de-abril/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2026-12-31"
+      "capturado": "2027-01-01"
     },
     {
       "id": "vc-9127",
@@ -644,7 +436,7 @@
       "enlace": "https://www.vivecali.com/event/rock-a-la-arena-03-los-prisioneros-los-toreros-muertos-ryan-rock/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2026-12-31"
+      "capturado": "2027-01-01"
     },
     {
       "id": "vc-4066",
@@ -660,7 +452,7 @@
       "enlace": "https://www.vivecali.com/event/carlos-vives-tour-al-sol-2026-cali/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2026-12-31"
+      "capturado": "2027-01-01"
     },
     {
       "id": "vc-16179",
@@ -676,7 +468,7 @@
       "enlace": "https://www.vivecali.com/event/andres-cepeda-en-cali-2027-arena-canaveralejo/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2026-12-31"
+      "capturado": "2027-01-01"
     },
     {
       "id": "vc-12063",
@@ -692,7 +484,7 @@
       "enlace": "https://www.vivecali.com/event/expocentro-cali-feria-empresarial-2027/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2026-12-31"
+      "capturado": "2027-01-01"
     },
     {
       "id": "vc-8050",
@@ -708,7 +500,7 @@
       "enlace": "https://www.vivecali.com/event/colombia-birdfair-world-birdfair-2027/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2026-12-31"
+      "capturado": "2027-01-01"
     }
   ]
 }
