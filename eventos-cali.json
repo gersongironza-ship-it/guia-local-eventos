@@ -1,43 +1,11 @@
 {
-  "actualizado": "2027-01-01",
+  "actualizado": "2027-01-02",
   "nota": "Datos básicos con enlace a la fuente. Fotos y textos pertenecen a cada fuente.",
   "fuentes": {
     "ViveCali": "https://www.vivecali.com",
     "Tuboleta": "https://tuboleta.com"
   },
   "eventos": [
-    {
-      "id": "vc-15483",
-      "titulo": "Fiesta de San Silvestre – Fin de Año en Cantina La 15",
-      "fecha_inicio": "2026-12-31",
-      "fecha_fin": "2027-01-01",
-      "hora": "19:00",
-      "lugar": null,
-      "ciudad": "Cali",
-      "categoria": "Bar y Tragos",
-      "precio": null,
-      "gratis": false,
-      "enlace": "https://www.vivecali.com/event/fiesta-de-san-silvestre-fin-de-ano-en-cantina-la-15/",
-      "fuente": "ViveCali",
-      "patrocinado": false,
-      "capturado": "2027-01-01"
-    },
-    {
-      "id": "vc-19413",
-      "titulo": "Ritual de San Silvestre: Vida Nueva Weekend en La Frecuencia Violeta (31 de diciembre)",
-      "fecha_inicio": "2026-12-31",
-      "fecha_fin": "2027-01-01",
-      "hora": "21:00",
-      "lugar": null,
-      "ciudad": "Cali",
-      "categoria": "Electrónica y Club",
-      "precio": null,
-      "gratis": false,
-      "enlace": "https://www.vivecali.com/event/ritual-de-san-silvestre-vida-nueva-weekend-en-la-frecuencia-violeta-31-de-diciembre/",
-      "fuente": "ViveCali",
-      "patrocinado": false,
-      "capturado": "2027-01-01"
-    },
     {
       "id": "vc-20564",
       "titulo": "Vinicius Honorio en Praia Club: «32 de diciembre» (1 de enero)",
@@ -52,23 +20,7 @@
       "enlace": "https://www.vivecali.com/event/vinicius-honorio-en-praia-club-32-de-diciembre-1-de-enero/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2027-01-01"
-    },
-    {
-      "id": "vc-19894",
-      "titulo": "Open Mic de comedia en La Cantera del Pombo (1 de enero)",
-      "fecha_inicio": "2027-01-01",
-      "fecha_fin": "2027-01-01",
-      "hora": "20:00",
-      "lugar": null,
-      "ciudad": "Cali",
-      "categoria": "Obra de Teatro",
-      "precio": null,
-      "gratis": false,
-      "enlace": "https://www.vivecali.com/event/open-mic-de-comedia-en-la-cantera-del-pombo-1-de-enero/",
-      "fuente": "ViveCali",
-      "patrocinado": false,
-      "capturado": "2027-01-01"
+      "capturado": "2027-01-02"
     },
     {
       "id": "vc-20528",
@@ -84,7 +36,7 @@
       "enlace": "https://www.vivecali.com/event/galas-del-unico-y-original-circo-atayde-en-el-teatro-san-fernando-15-al-17-de-enero/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2027-01-01"
+      "capturado": "2027-01-02"
     },
     {
       "id": "vc-20543",
@@ -100,7 +52,7 @@
       "enlace": "https://www.vivecali.com/event/candlelight-las-cuatro-estaciones-de-vivaldi-en-el-museo-la-tertulia-16-de-enero/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2027-01-01"
+      "capturado": "2027-01-02"
     },
     {
       "id": "vc-17725",
@@ -116,7 +68,7 @@
       "enlace": "https://www.vivecali.com/event/candlelight-coldplay-ed-sheeran-en-la-cinemateca-la-tertulia/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2027-01-01"
+      "capturado": "2027-01-02"
     },
     {
       "id": "vc-16254",
@@ -132,7 +84,7 @@
       "enlace": "https://www.vivecali.com/event/candlelight-tributo-a-juan-gabriel-museo-la-tertulia/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2027-01-01"
+      "capturado": "2027-01-02"
     },
     {
       "id": "vc-20546",
@@ -148,7 +100,7 @@
       "enlace": "https://www.vivecali.com/event/candlelight-exitos-de-la-salsa-en-el-museo-la-tertulia-30-de-enero/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2027-01-01"
+      "capturado": "2027-01-02"
     },
     {
       "id": "vc-16255",
@@ -164,7 +116,7 @@
       "enlace": "https://www.vivecali.com/event/candlelight-tributo-a-juan-luis-guerra-museo-la-tertulia/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2027-01-01"
+      "capturado": "2027-01-02"
     },
     {
       "id": "vc-20549",
@@ -180,7 +132,7 @@
       "enlace": "https://www.vivecali.com/event/candlelight-tributo-a-michael-jackson-en-el-museo-la-tertulia-6-de-febrero/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2027-01-01"
+      "capturado": "2027-01-02"
     },
     {
       "id": "vc-20534",
@@ -196,7 +148,7 @@
       "enlace": "https://www.vivecali.com/event/ricardo-quevedo-caer-con-estilo-en-el-teatro-calima-12-de-febrero/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2027-01-01"
+      "capturado": "2027-01-02"
     },
     {
       "id": "vc-20540",
@@ -212,7 +164,7 @@
       "enlace": "https://www.vivecali.com/event/chicho-arias-y-ahora-que-en-cali-teatro-12-de-febrero/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2027-01-01"
+      "capturado": "2027-01-02"
     },
     {
       "id": "vc-16256",
@@ -228,7 +180,7 @@
       "enlace": "https://www.vivecali.com/event/candlelight-disney-journeys-museo-la-tertulia/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2027-01-01"
+      "capturado": "2027-01-02"
     },
     {
       "id": "vc-16258",
@@ -244,7 +196,7 @@
       "enlace": "https://www.vivecali.com/event/candlelight-especial-san-valentin-museo-la-tertulia/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2027-01-01"
+      "capturado": "2027-01-02"
     },
     {
       "id": "vc-17902",
@@ -260,7 +212,7 @@
       "enlace": "https://www.vivecali.com/event/cassie-raptor-francia-hard-techno-maktub-x-beat-hell-la-frecuencia-violeta/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2027-01-01"
+      "capturado": "2027-01-02"
     },
     {
       "id": "vc-20537",
@@ -276,7 +228,7 @@
       "enlace": "https://www.vivecali.com/event/andres-lopez-la-pelota-de-letras-en-el-teatro-calima-4-de-marzo/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2027-01-01"
+      "capturado": "2027-01-02"
     },
     {
       "id": "vc-20552",
@@ -292,7 +244,7 @@
       "enlace": "https://www.vivecali.com/event/candlelight-stranger-things-en-el-museo-la-tertulia-5-de-marzo/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2027-01-01"
+      "capturado": "2027-01-02"
     },
     {
       "id": "vc-20522",
@@ -308,7 +260,7 @@
       "enlace": "https://www.vivecali.com/event/hombres-a-la-plancha-la-gran-noche-en-la-arena-usc-6-de-marzo/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2027-01-01"
+      "capturado": "2027-01-02"
     },
     {
       "id": "vc-16169",
@@ -324,7 +276,7 @@
       "enlace": "https://www.vivecali.com/event/ii-congreso-internacional-de-neurociencias-del-contexto-al-cerebro-arena-usc/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2027-01-01"
+      "capturado": "2027-01-02"
     },
     {
       "id": "vc-17728",
@@ -340,7 +292,7 @@
       "enlace": "https://www.vivecali.com/event/the-jazz-room-tributo-a-frank-sinatra-y-louis-armstrong-en-9th-avenue/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2027-01-01"
+      "capturado": "2027-01-02"
     },
     {
       "id": "vc-20246",
@@ -356,7 +308,7 @@
       "enlace": "https://www.vivecali.com/event/arcangel-la-maravilla-en-concierto-en-el-estadio-pascual-guerrero-13-de-marzo-de-2027/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2027-01-01"
+      "capturado": "2027-01-02"
     },
     {
       "id": "vc-14112",
@@ -372,7 +324,7 @@
       "enlace": "https://www.vivecali.com/event/rata-blanca-leyenda-tour-40-aniversario-cali/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2027-01-01"
+      "capturado": "2027-01-02"
     },
     {
       "id": "vc-12667",
@@ -388,7 +340,7 @@
       "enlace": "https://www.vivecali.com/event/caifanes-en-cali-arena-canaveralejo/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2027-01-01"
+      "capturado": "2027-01-02"
     },
     {
       "id": "vc-12393",
@@ -404,7 +356,7 @@
       "enlace": "https://www.vivecali.com/event/alex-ubago-gira-que-pides-tu-25-aniversario/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2027-01-01"
+      "capturado": "2027-01-02"
     },
     {
       "id": "vc-20525",
@@ -420,7 +372,7 @@
       "enlace": "https://www.vivecali.com/event/piaf-the-show-hymne-a-la-mome-con-nathalie-lermitte-en-la-arena-usc-17-de-abril/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2027-01-01"
+      "capturado": "2027-01-02"
     },
     {
       "id": "vc-9127",
@@ -436,7 +388,7 @@
       "enlace": "https://www.vivecali.com/event/rock-a-la-arena-03-los-prisioneros-los-toreros-muertos-ryan-rock/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2027-01-01"
+      "capturado": "2027-01-02"
     },
     {
       "id": "vc-4066",
@@ -452,7 +404,7 @@
       "enlace": "https://www.vivecali.com/event/carlos-vives-tour-al-sol-2026-cali/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2027-01-01"
+      "capturado": "2027-01-02"
     },
     {
       "id": "vc-16179",
@@ -468,7 +420,7 @@
       "enlace": "https://www.vivecali.com/event/andres-cepeda-en-cali-2027-arena-canaveralejo/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2027-01-01"
+      "capturado": "2027-01-02"
     },
     {
       "id": "vc-12063",
@@ -484,7 +436,7 @@
       "enlace": "https://www.vivecali.com/event/expocentro-cali-feria-empresarial-2027/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2027-01-01"
+      "capturado": "2027-01-02"
     },
     {
       "id": "vc-8050",
@@ -500,7 +452,7 @@
       "enlace": "https://www.vivecali.com/event/colombia-birdfair-world-birdfair-2027/",
       "fuente": "ViveCali",
       "patrocinado": false,
-      "capturado": "2027-01-01"
+      "capturado": "2027-01-02"
     }
   ]
 }
